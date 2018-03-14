@@ -83,7 +83,7 @@ map.addScreenState(AppMenu) { screenState in
 
 The menu has options as before, but the toggles no longer dismiss the menu.
 
-### Solution: Use `transitionTo:` in the toggle action.
+### Solution: Use `transitionTo:` in the toggle action.
 
 ```swift
 map.addScreenState(AppMenu) { screenState in 
